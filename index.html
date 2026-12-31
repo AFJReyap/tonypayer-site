@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anthony &quot;Tony&quot; Payer — Real Estate Agent for Ward Wight Sotheby's International Realty in Manasquan, NJ. Serving the Jersey Shore from Asbury Park to Brielle, including Wall Township, in Monmouth and Ocean Counties, with Dedication and Trust." />
+  <title>Anthony "Tony" Payer | Jersey Shore Realtor · Dedication & Trust</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      /* Sotheby's International Realty brand palette */
+      --navy:    #002349;   /* SIR Blue */
+      --slate:   #12427a;   /* lighter tint of SIR Blue for hovers */
+      --gold:    #C29B40;   /* SIR Accent Gold (fills, rules, text on navy only) */
+      --gold-lt: #D6B15A;   /* gold tint for text on navy */
+      --cream:   #f2f3f5;   /* neutral light grey */
+      --warm-wh: #ffffff;
+      --mist:    #dfe2e6;
+      --text:    #1f2122;   /* SIR dark grey */
+      --text-lt: #5b6166;   /* body grey, darker than #666 for readability */
+      --serif:   'Cormorant Garamond', Georgia, serif;
+      --sans:    'Jost', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      font-weight: 400;
+      color: var(--text);
+      background: var(--warm-wh);
+      overflow-x: hidden;
+    }
+
+    /* ── TOPBAR ───────────────────────────────────────── */
+    .topbar {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 9px 40px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 32px;
+      align-items: center;
+    }
+    .topbar a { color: var(--gold-lt); text-decoration: none; }
+    .topbar a:hover { color: #fff; }
+
+    /* ── HEADER / NAV ─────────────────────────────────── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      min-height: 72px;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--mist);
+      padding: 0 40px;
+      gap: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 8px;
+      padding-bottom: 8px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .logo-name {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: 0.01em;
+    }
+    .logo-tag {
+      font-size: 0.6rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-lt);   /* grey on white: readable; gold stays for fills/rules */
+      margin-top: 4px;
+      line-height: 1.3;
+    }
+
+    nav { display: flex; gap: 6px; align-items: center; }
+    nav a {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-lt);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 2px;
+      transition: color 0.2s, background 0.2s;
+    }
+    nav a:hover { color: var(--navy); background: var(--cream); }
+    .nav-cta {
+      background: var(--navy);
+      color: var(--gold-lt) !important;
+      border-radius: 2px;
+      padding: 8px 18px !important;
+    }
+    .nav-cta:hover { background: var(--slate) !important; }
+
+    /* ── HERO ─────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      height: 92vh;
+      min-height: 600px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(0deg, rgba(0,35,73,0.93) 0%, rgba(0,35,73,0.86) 62%, rgba(0,35,73,0.5) 88%, rgba(0,35,73,0.45) 100%),
+        url('images/hero-sea-girt.jpg') center/cover no-repeat;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 80px 72px;
+      max-width: 780px;
+      animation: fadeUp 1.2s ease both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-eyebrow {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.8rem, 5.5vw, 4.4rem);
+      font-weight: 300;
+      color: #fff;
+      line-height: 1.1;
+      margin-bottom: 22px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-lt);
+    }
+    .hero-sub {
+      font-size: 1.05rem;
+      font-weight: 400;
+      color: #ffffff;
+      line-height: 1.7;
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 14px 32px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--gold-lt); transform: translateY(-1px); }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 13px 32px;
+      border: 1px solid rgba(255,255,255,0.5);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      display: inline-block;
+    }
+    .btn-outline:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+
+    /* ── TRUST BAR ────────────────────────────────────── */
+    .trust-bar {
+      background: var(--navy);
+      padding: 28px 80px;
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+      animation: fadeIn 1s 0.6s both;
+    }
+    @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+
+    .trust-item {
+      text-align: center;
+      color: #ffffff;
+    }
+    .trust-num {
+      font-family: var(--serif);
+      font-size: 2.2rem;
+      font-weight: 300;
+      color: var(--gold-lt);
+      line-height: 1;
+    }
+    .trust-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.88);
+      margin-top: 4px;
+    }
+
+    /* ── SECTION SHARED ───────────────────────────────── */
+    section { padding: 90px 80px; }
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-label::before {
+      content: '';
+      width: 28px;
+      height: 2px;
+      background: var(--gold);
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3.5vw, 2.9rem);
+      font-weight: 300;
+      color: var(--navy);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+    .section-title em { font-style: italic; color: var(--slate); }
+    .section-body {
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.8;
+      color: var(--text-lt);
+      max-width: 640px;
+    }
+
+    /* ── ABOUT ────────────────────────────────────────── */
+    .about {
+      background: var(--warm-wh);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-img-wrap {
+      position: relative;
+    }
+    .about-img-wrap::before {
+      content: '';
+      position: absolute;
+      top: -20px;
+      left: -20px;
+      right: 20px;
+      bottom: 20px;
+      border: 1px solid var(--gold);
+      opacity: 0.4;
+      z-index: 0;
+    }
+    .about-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      position: relative;
+      z-index: 1;
+      }
+
+    .about-text .section-body { margin-bottom: 20px; }
+
+    .about-details {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .about-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: var(--text-lt);
+      line-height: 1.5;
+    }
+    .about-detail-icon {
+      color: var(--gold);
+      font-size: 1rem;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    /* ── SERVICES ─────────────────────────────────────── */
+    .services {
+      background: var(--cream);
+    }
+    .services-header { margin-bottom: 52px; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+    }
+    .service-card {
+      background: var(--warm-wh);
+      padding: 44px 36px;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.3s;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s ease;
+    }
+    .service-card:hover { background: #fff; }
+    .service-card:hover::after { transform: scaleX(1); }
+
+    .service-num {
+      font-family: var(--serif);
+      font-size: 3rem;
+      font-weight: 300;
+      color: #b4bac1;
+      line-height: 1;
+      margin-bottom: 18px;
+    }
+    .service-title {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+    .service-desc {
+      font-size: 0.92rem;
+      font-weight: 400;
+      line-height: 1.75;
+      color: var(--text-lt);
+    }
+
+    /* ── TESTIMONIALS ─────────────────────────────────── */
+    .testimonials {
+      background: var(--navy);
+      color: #ffffff;
+    }
+    .testimonials .section-title { color: #ffffff; }
+    .testimonials .section-label { color: #ffffff; }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 52px;
+    }
+    .testimonial-card {
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 36px 32px;
+      position: relative;
+    }
+    .testimonial-card::before {
+      content: '\201C';
+      font-family: var(--serif);
+      font-size: 5rem;
+      color: var(--gold);
+      opacity: 0.6;
+      position: absolute;
+      top: 10px;
+      left: 24px;
+      line-height: 1;
+    }
+    .testimonial-text {
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      font-style: italic;
+      font-weight: 300;
+      line-height: 1.8;
+      color: #ffffff;
+      margin-bottom: 22px;
+    }
+    .testimonial-author {
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+    }
+
+    /* ── AREAS ────────────────────────────────────────── */
+    .areas {
+      background: var(--warm-wh);
+    }
+    .areas-header { margin-bottom: 52px; }
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .area-card {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+      cursor: pointer;
+    }
+    .area-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+      }
+    .area-card:hover img { transform: scale(1.04); }
+    .area-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(13,31,45,0.85) 0%, rgba(13,31,45,0.1) 60%);
+      display: flex;
+      align-items: flex-end;
+      padding: 24px 20px;
+    }
+    .area-name {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: #fff;
+      font-weight: 400;
+    }
+
+    .areas-referrals {
+      margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--mist);
+      max-width: 820px; font-size: 0.98rem; line-height: 1.8; color: var(--text-lt);
+    }
+    .areas-referrals strong { color: var(--navy); font-weight: 600; }
+
+    /* ── COMMUNITY GALLERY ────────────────────────────── */
+    .community { background: var(--cream); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
+    .gallery-item { position: relative; overflow: hidden; aspect-ratio: 4/3; margin: 0; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .gallery-item figcaption {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 34px 16px 12px;
+      background: linear-gradient(0deg, rgba(0,35,73,0.92), rgba(0,35,73,0));
+      color: #ffffff; font-size: 0.86rem; font-weight: 500;
+    }
+
+    /* ── COLLECTION ───────────────────────────────────── */
+    .collection {
+      background: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      min-height: 480px;
+    }
+    .collection-img {
+      background: url('images/shore-report-inlet.jpg') center/cover no-repeat;
+      min-height: 400px;
+    }
+    .collection-text {
+      padding: 80px 70px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .collection-text .section-body { margin-bottom: 32px; }
+
+    .pub-title { font-family: var(--serif); font-size: 1.7rem; font-weight: 400; color: var(--navy); margin-bottom: 10px; }
+
+    /* ── CONTACT STRIP ────────────────────────────────── */
+    .contact-strip {
+      background: var(--gold);
+      padding: 52px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    .contact-strip h2 {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 300;
+      color: var(--navy);
+    }
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .contact-line {
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+    .contact-line a { color: var(--navy); text-decoration: none; font-weight: 500; }
+    .contact-line a:hover { text-decoration: underline; }
+
+    .btn-dark {
+      background: var(--navy);
+      color: var(--gold-lt);
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 14px 32px;
+      display: inline-block;
+      transition: background 0.2s;
+    }
+    .btn-dark:hover { background: var(--slate); }
+
+    /* ── FOOTER ───────────────────────────────────────── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.85);
+      padding: 44px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    footer .logo-name { font-family: var(--serif); font-size: 1.2rem; color: #ffffff; }
+    footer .logo-tag { color: var(--gold-lt); font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 2px; }
+    footer p { font-size: 0.78rem; letter-spacing: 0.04em; }
+    footer a { color: var(--gold-lt); text-decoration: none; font-size: 0.78rem; }
+    footer a:hover { text-decoration: underline; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+    /* ── SOTHEBY'S BADGE ──────────────────────────────── */
+    .sothebys-badge {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 22px;
+      background: #ffffff;
+      border: 1px solid var(--mist);
+      border-left: 3px solid var(--gold);
+      border-radius: 2px;
+      margin-top: 32px;
+      max-width: fit-content;
+    }
+    .sothebys-badge img { height: 36px; }
+    .sothebys-badge span {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .profile-link {
+      display: inline-block; margin-top: 22px;
+      font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--navy); text-decoration: none;
+      border-bottom: 2px solid var(--gold); padding-bottom: 3px;
+    }
+    .profile-link:hover { color: var(--slate); }
+
+    /* ── SCROLL REVEAL ────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── RESPONSIVE ───────────────────────────────────── */
+    @media (max-width: 1024px) {
+      section { padding: 70px 40px; }
+      .hero-content { padding: 0 40px 60px; }
+      .trust-bar { padding: 28px 40px; gap: 40px; }
+      .about { grid-template-columns: 1fr; gap: 40px; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .areas-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .collection { grid-template-columns: 1fr; }
+      .collection-img { min-height: 280px; }
+      .collection-text { padding: 50px 40px; }
+      .contact-strip { padding: 40px; flex-direction: column; align-items: flex-start; }
+      footer { padding: 36px 40px; }
+    }
+    @media (max-width: 640px) {
+      header { padding: 0 20px; }
+      .topbar { padding: 8px 20px; font-size: 0.65rem; gap: 16px; }
+      nav a:not(.nav-cta) { display: none; }
+      .topbar { justify-content: center; }
+      .topbar span:last-child { display: none; }
+      .topbar a { white-space: nowrap; }
+      .logo-name { font-size: 1.25rem; }
+      .logo-tag { font-size: 0.54rem; letter-spacing: 0.08em; }
+      .hero-eyebrow { font-size: 0.66rem; letter-spacing: 0.1em; line-height: 1.6; }
+      section { padding: 56px 24px; }
+      .hero-content { padding: 0 24px 48px; }
+      .trust-bar { padding: 24px; gap: 28px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .areas-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .contact-strip { padding: 32px 24px; }
+      footer { padding: 30px 24px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span><a href="tel:7323190408">(732) 319-0408</a></span>
+    <span><a href="mailto:APayer@WardWightSIR.com">APayer@WardWightSIR.com</a></span>
+    <span>206 E. Main St, Manasquan, NJ</span>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <span class="logo-name">Anthony "Tony" Payer</span>
+      <span class="logo-tag">Jersey Shore Realtor · Ward Wight Sotheby's International Realty</span>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#areas">Areas</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Ward Wight Sotheby's International Realty · Manasquan, NJ</p>
+      <h1>The Jersey Shore,<br /><em>Expertly Represented</em></h1>
+      <p class="hero-sub">Helping home sellers and buyers navigate dynamic markets with dedication, trust, and a million-dollar experience at every price point.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Sell My Home</a>
+        <a href="#services" class="btn-outline">Find a Home</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar reveal">
+    <div class="trust-item">
+      <div class="trust-num">20+</div>
+      <div class="trust-label">Years of Experience</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">100%</div>
+      <div class="trust-label">Client Dedication</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">Global</div>
+      <div class="trust-label">Sotheby's Network</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">Local</div>
+      <div class="trust-label">Jersey Shore Expertise</div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-img-wrap reveal">
+      <img
+        src="images/tony-payer.jpg" width="1000" height="928"
+        alt="Anthony &quot;Tony&quot; Payer — Jersey Shore REALTOR"
+      />
+    </div>
+    <div class="about-text reveal">
+      <p class="section-label">About Tony</p>
+      <h2 class="section-title">Dedication &amp; Trust,<br /><em>From Start to Close</em></h2>
+      <p class="section-body">
+        Tony brings buyers and sellers together, and welcomes the referrals that follow trust, integrity, market knowledge, and effectiveness in uniting families and homes. With over 20 years in Information Technology before entering real estate, Tony brings genuine business integrity and a reputation for excellent customer service.
+      </p>
+      <p class="section-body" style="margin-top:14px;">
+        Tony loves the Jersey Shore — its education, sports, dining, boating, beaches, and community. A Rutgers University graduate in Industrial Engineering and Business, he brings analytical rigor and personal warmth to every transaction.
+      </p>
+
+      <div class="about-details">
+        <div class="about-detail">
+          <span class="about-detail-icon">◆</span>
+          <span>Member, National Association of Realtors &amp; Monmouth Ocean Regional REALTORS</span>
+        </div>
+        <div class="about-detail">
+          <span class="about-detail-icon">◆</span>
+          <span>Executive Committee Volunteer, SCORE Monmouth Business Mentors</span>
+        </div>
+        <div class="about-detail">
+          <span class="about-detail-icon">◆</span>
+          <span>Ward Wight Sotheby's International Realty, 206 E. Main St, Manasquan</span>
+        </div>
+      </div>
+
+      <div class="sothebys-badge">
+        <span>Ward Wight · Manasquan, NJ</span>
+      </div>
+
+      <a class="profile-link" href="https://www.sothebysrealty.com/wardwightsir/eng/associate/801-a-658-4028936/anthony-payer" target="_blank" rel="noopener">View my profile on Sotheby’s International Realty &rarr;</a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services-header reveal">
+      <p class="section-label">What I Do</p>
+      <h2 class="section-title">A Full-Service<br /><em>Real Estate Partner</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <h3 class="service-title">Sell Your Home</h3>
+        <p class="service-desc">From strategic pricing and professional marketing through Ward Wight Sotheby’s International Realty’s exclusive publications to skilled negotiation and a smooth closing — I manage every detail so you can focus on your life.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <h3 class="service-title">Find Your Home</h3>
+        <p class="service-desc">Whether you're searching for a primary residence, vacation retreat, or investment property on the Jersey Shore, I listen first, then work tirelessly to find exactly what fits your life.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <h3 class="service-title">Luxury Marketing</h3>
+        <p class="service-desc">Through Ward Wight Sotheby's, your home gains global brand recognition, worldwide distribution, and referral networks that deliver unsurpassed exposure to qualified buyers worldwide.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">04</div>
+        <h3 class="service-title">For Sale By Owner</h3>
+        <p class="service-desc">Thinking of selling yourself? I can explain the FSBO landscape honestly and help you decide if the complexity and time investment is truly worth it for your situation.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">05</div>
+        <h3 class="service-title">Market Reports</h3>
+        <p class="service-desc">Accurate, current data on Monmouth and Ocean County shore markets. Know where your home stands before you decide to list, buy, or hold.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-num">06</div>
+        <h3 class="service-title">Home Valuation</h3>
+        <p class="service-desc">Curious what your home is worth today? I provide honest, data-driven valuations — no pressure, no obligation. Just the information you need to make a smart decision.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="reveal">
+      <p class="section-label">Client Stories</p>
+      <h2 class="section-title">What Clients Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <p class="testimonial-text">
+          "From start to finish, we never questioned your ethics in this transaction. Your professionalism and marketing was far superior and really helped sell the house."
+        </p>
+        <p class="testimonial-author">— Kevin &amp; Lynn</p>
+      </div>
+      <div class="testimonial-card reveal">
+        <p class="testimonial-text">
+          "Tony Payer was by far the best partner we've ever worked with in many real estate deals. He understood our needs, explored all options, and helped navigate every obstacle to ensure we stayed on schedule."
+        </p>
+        <p class="testimonial-author">— Michael &amp; Lillianne T.</p>
+      </div>
+      <div class="testimonial-card reveal">
+        <p class="testimonial-text">
+          "This is the 6th house we've purchased, and Tony is by far the best realtor we've ever had. Patient, a great listener, quick to respond, very generous with his time. He really likes his job and it shows!"
+        </p>
+        <p class="testimonial-author">— Rebecca &amp; John R.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section class="areas" id="areas">
+    <div class="areas-header reveal">
+      <p class="section-label">Communities</p>
+      <h2 class="section-title">The Jersey Shore,<br /><em>I Know It Well</em></h2>
+      <p class="section-body">Serving the Jersey Shore from Asbury Park to Brielle, including Wall Township, in Monmouth and Ocean Counties.</p>
+    </div>
+    <div class="areas-grid">
+      <div class="area-card reveal">
+        <img src="images/area-sea-girt.jpg" alt="Sunset over Wreck Pond, Sea Girt" loading="lazy" />
+        <div class="area-overlay"><span class="area-name">Sea Girt</span></div>
+      </div>
+      <div class="area-card reveal">
+        <img src="images/area-wall-township.jpg" alt="Alpaca farm in Wall Township" loading="lazy" />
+        <div class="area-overlay"><span class="area-name">Wall Township</span></div>
+      </div>
+      <div class="area-card reveal">
+        <img src="images/area-manasquan.jpg" alt="Beachfront in Manasquan" loading="lazy" />
+        <div class="area-overlay"><span class="area-name">Manasquan</span></div>
+      </div>
+      <div class="area-card reveal" style="background: var(--navy); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; padding: 32px;">
+        <p style="font-family:var(--serif);font-size:1.1rem;color:var(--cream);text-align:center;line-height:1.6;">Also serving<br />Spring Lake · Spring Lake Heights · Belmar · Bradley Beach · Asbury Park · Point Pleasant · Brielle</p>
+        <a href="#contact" class="btn-primary" style="margin-top:8px;">Ask About Your Area</a>
+      </div>
+    </div>
+    <p class="areas-referrals"><strong>Beyond the shore:</strong> Referrals from clients and colleagues, including agents and attorneys, have also taken me to Aberdeen, Brick, Colts Neck, Forked River, Freehold, Marlboro, Middletown, Mystic Islands, Neptune, Pine Beach, and Waretown.</p>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="community" id="community">
+    <div>
+      <p class="section-label">Community</p>
+      <h2 class="section-title">Life Along<br /><em>the Shore</em></h2>
+      <p class="section-body">Festivals, farms, beaches and the inlet: the everyday places that make these towns home.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item"><img src="images/gallery-fireman-fair.jpg" alt="Ferris wheel lit up at dusk at the Manasquan Fireman’s Fair" loading="lazy" /><figcaption>Fireman’s Fair, Manasquan</figcaption></figure>
+      <figure class="gallery-item"><img src="images/gallery-festival-of-trees.jpg" alt="Decorated evergreens along a path at the Festival of Trees in Wall Township" loading="lazy" /><figcaption>Festival of Trees, Wall Township</figcaption></figure>
+      <figure class="gallery-item"><img src="images/gallery-surf-city.jpg" alt="Chalk art by the beach in Manasquan with a vintage surf car" loading="lazy" /><figcaption>Manasquan is Surf City</figcaption></figure>
+      <figure class="gallery-item"><img src="images/gallery-surfer-car.jpg" alt="Vintage car with a wooden surfboard on the roof at the Manasquan beach" loading="lazy" /><figcaption>Classic surfer car, Manasquan</figcaption></figure>
+      <figure class="gallery-item"><img src="images/gallery-manasquan-inlet.jpg" alt="Fishing boat passing through the Manasquan Inlet" loading="lazy" /><figcaption>Manasquan Inlet</figcaption></figure>
+      <figure class="gallery-item"><img src="images/gallery-dolphin-tree.jpg" alt="Colorful carved dolphin sculpture in a Manasquan garden" loading="lazy" /><figcaption>Dolphin tree carving, Manasquan</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- THE COLLECTION -->
+  <section class="collection" style="padding:0">
+    <div class="collection-img" role="img" aria-label="View across the Manasquan Inlet"></div>
+    <div class="collection-text reveal">
+      <p class="section-label">Ward Wight Sotheby’s International Realty</p>
+      <h2 class="section-title">Exclusive <em>Publications</em></h2>
+      <h3 class="pub-title">The Shore Report</h3>
+      <p class="section-body">
+        Market Insights, notable listings and trends shaping the Jersey Shore.
+      </p>
+      <a href="https://www.sothebysrealty.com/wardwightsir/eng/market-report" target="_blank" rel="noopener" class="btn-primary" style="margin-top: 32px;">View The Shore Report</a>
+    </div>
+  </section>
+
+  <!-- CONTACT STRIP -->
+  <div class="contact-strip reveal" id="contact">
+    <div>
+      <h2>Ready to take the next step?</h2>
+      <p style="font-size:0.95rem; color: var(--navy); margin-top:6px; font-weight:400;">Let's talk. No pressure, just honest guidance.</p>
+    </div>
+    <div class="contact-info">
+      <span class="contact-line">Cell: <a href="tel:7323190408">(732) 319-0408</a></span>
+      <span class="contact-line">Office: <a href="tel:7322232266">(732) 223-2266</a></span>
+      <span class="contact-line">Email: <a href="mailto:APayer@WardWightSIR.com">APayer@WardWightSIR.com</a></span>
+    </div>
+    <a href="mailto:APayer@WardWightSIR.com" class="btn-dark">Send a Message</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="logo-name">Anthony "Tony" Payer</div>
+      <div class="logo-tag">Dedication &amp; Trust · Jersey Shore Realtor</div>
+      <p style="margin-top:12px;">206 E. Main St, Manasquan, NJ 08736</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#areas">Areas</a>
+      <a href="#community">Community</a>
+      <a href="http://www.wardwight.com" target="_blank" rel="noopener">Ward Wight SIR</a>
+    </div>
+    <p style="font-size:0.68rem;">© Anthony "Tony" Payer, Realtor — Dedication and Trust. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
