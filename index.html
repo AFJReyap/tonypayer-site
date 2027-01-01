@@ -473,6 +473,8 @@
     }
     .areas-referrals strong { color: var(--navy); font-weight: 600; }
 
+    .area-card-text { aspect-ratio: auto; overflow: visible; cursor: default; min-height: 220px; }
+
     /* ── COMMUNITY GALLERY ────────────────────────────── */
     .community { background: var(--cream); }
     .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
@@ -641,7 +643,9 @@
       .hero-content { padding: 0 24px 48px; }
       .trust-bar { padding: 24px; gap: 28px; }
       .services-grid { grid-template-columns: 1fr; }
-      .areas-grid { grid-template-columns: 1fr 1fr; }
+      .areas-grid { grid-template-columns: 1fr; }
+      .area-card { aspect-ratio: 16/10; }
+      .area-card-text { aspect-ratio: auto; }
       .gallery-grid { grid-template-columns: 1fr; }
       .contact-strip { padding: 32px 24px; }
       footer { padding: 30px 24px; flex-direction: column; align-items: flex-start; }
@@ -824,7 +828,7 @@
     </div>
     <div class="areas-grid">
       <div class="area-card reveal">
-        <img src="images/area-sea-girt.jpg" alt="Sunset over Wreck Pond, Sea Girt" loading="lazy" />
+        <img src="images/area-sea-girt.jpg" alt="Sunset over Wreck Pond, Spring Lake" loading="lazy" />
         <div class="area-overlay"><span class="area-name">Spring Lake</span></div>
       </div>
       <div class="area-card reveal">
@@ -835,8 +839,8 @@
         <img src="images/area-manasquan.jpg" alt="Beachfront in Manasquan" loading="lazy" />
         <div class="area-overlay"><span class="area-name">Manasquan</span></div>
       </div>
-      <div class="area-card reveal" style="background: var(--navy); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; padding: 32px;">
-        <p style="font-family:var(--serif);font-size:1.1rem;color:var(--cream);text-align:center;line-height:1.6;">Also serving<br />Sea Girt · Spring Lake Heights · Belmar · Lake Como · Bradley Beach · Asbury Park · Point Pleasant · Brielle</p>
+      <div class="area-card area-card-text reveal" style="background: var(--navy); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; padding: 32px;">
+        <p style="font-family:var(--serif);font-size:1.1rem;color:var(--cream);text-align:center;line-height:1.6;">Also serving<br />Sea Girt · Spring Lake Heights · Lake Como · Belmar · Bradley Beach · Asbury Park · Point Pleasant · Brielle</p>
         <a href="#contact" class="btn-primary" style="margin-top:8px;">Ask About Your Area</a>
       </div>
     </div>
